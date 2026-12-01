@@ -1,6 +1,6 @@
 # Gnosis Research Center
 
-Public record digest: 31 projects, 47 member profiles, 367 publications, 7 patents.
+Public record digest: 31 projects, 47 member profiles, 369 publications, 7 patents.
 Unknown fields are identified as unknown. Bibliographic titles and abstracts reproduce the canonical public records.
 
 ## Projects
@@ -1082,6 +1082,15 @@ github: https://github.com/RifatXia
 
 ## Publications
 
+### Rethinking Tiered Memory Management through Memory Access Concurrency
+URL: https://grc.iit.edu/gnosis/publications/song-2027-rethinking-tiered-memory-b21c/
+Authors: H. Song; X. Lu; S. He; X.-H. Sun
+Venue: The 33rd IEEE International Symposium on High-Performance Computer Architecture (HPCA 2027)
+Date: 2027-03
+Type: Conference
+Status: accepted
+DOI: unknown
+
 ### Acropolis: A Portable, AI-Driven Semantic Search System for HPC
 URL: https://grc.iit.edu/gnosis/publications/pawar-2026-acropolis-1f2a/
 Authors: R. Pawar; L. Logan; J. Cernuda; X.-H. Sun; A. Kougkas
@@ -1171,6 +1180,7 @@ Type: Workshop
 Status: accepted
 DOI: unknown
 Abstract: GPUDirect Storage (GDS) copies NVMe data into GPU memory, bypassing the CPU data path and the identity linking an operation to the device work it causes. To our knowledge, no external GDS tool attributes a device command to its causing application operation: cuFile stops at the call, counters report only aggregates, and time-based matching fails once submission is asynchronous, even at one operation in flight. We present GDSight, which attributes each NVMe command to the operation that caused it, whether it entered cuFile or fell back to POSIX. Using eBPF, it matches commands by timing and by physical address, and only address survives asynchrony. On unmodified KvikIO, NIXL and HDF5 we pin pathologies to their cause: a silent bypass cuFile's counters miss, 4× device amplification, and 22× tail inflation. We show that each diagnosis resolves to a measured intervention, worth up to 17× where throughput is the limit, or none.
+pdf: https://grc.iit.edu/papers/2026/yildirim-2026-gdsight-4e6a.pdf
 code: https://github.com/izzet/gdsight
 artifact: https://doi.org/10.5281/zenodo.22718932
 program: https://sc26.conference-program.com/presentation/?id=ws_pdsw125&sess=sess129
@@ -1231,8 +1241,18 @@ Venue: 35th International Conference on Parallel Architectures and Compilation T
 Date: 2026-10
 Type: Conference
 Status: accepted
-DOI: unknown
+DOI: https://doi.org/10.1145/3838684.3846855
+pdf: https://grc.iit.edu/papers/2026/hu-2026-improving-data-reuse-3e1f.pdf
 program: https://pact2026.github.io/program/#papers
+
+### Memory-bounded Scalable Computing: Its History and Pivoting Role in the AI Era
+URL: https://grc.iit.edu/gnosis/publications/sun-2026-memory-bounded-scalable-2aab/
+Authors: X.-H. Sun; X. Lu
+Venue: IEEE Transactions on Parallel and Distributed Systems (TPDS)
+Date: 2026-11
+Type: Journal
+Status: accepted
+DOI: unknown
 
 ### Metis: Agentic Knowledge Synthesis for Explainable I/O Performance in HPC Systems
 URL: https://grc.iit.edu/gnosis/publications/youssef-2026-metis-7b21/
@@ -1262,6 +1282,7 @@ Date: 2026-11
 Type: Workshop
 Status: accepted
 DOI: unknown
+pdf: https://grc.iit.edu/papers/2026/devarajan-2026-orion-1c17.pdf
 program: https://sc26.conference-program.com/presentation/?id=ws_prot104&sess=sess131
 
 ### PagedEviction: Structured Block-wise KV Cache Pruning for Efficient Large Language Model Inference
@@ -1312,6 +1333,8 @@ Type: Poster
 Status: accepted
 DOI: unknown
 Abstract: Scientific workflows increasingly run as fleets of LLM agents analysing immutable datasets. On a shared compute node, independent staging repeats source reads and creates storage contention, while each job discovers its inputs during reasoning. StageOnce coordinates these speculative path predictions through a node-local daemon, coalescing concurrent misses into one immutable copy while preserving dataset versions and private outputs. Tools read staged inputs directly from the filesystem, without per-read coordination. Recorded-session replays in genomics and astronomy on SSD and HDD backends reduce fleet makespan by 31-51% at 12 concurrent jobs against independent staging. Logical staging remains one copy across every tested fleet size. An ablation isolates speculation, which reduces makespan by 8-49% against reactive shared caching. StageOnce beats independent staging when fleet demand exceeds what reasoning windows can hide and reuse amortises coordination overhead, while smaller working sets can make direct reads or prologue bulk copies preferable.
+pdf: https://grc.iit.edu/papers/2026/yildirim-2026-stageonce-6b8e.pdf
+poster: https://grc.iit.edu/papers/2026/yildirim-2026-stageonce-6b8e-poster.pdf
 program: https://sc26.conference-program.com/presentation/?id=rpost305&sess=sess313
 
 ### ToolFuse: Provenance-Aware In-Flight Coalescing of Redundant Agent Tool Calls
@@ -1323,6 +1346,8 @@ Type: Poster
 Status: accepted
 DOI: unknown
 Abstract: Scientific workflows increasingly run as fleets of LLM agents analysing immutable datasets. Independent agents can issue equivalent expensive read-only tool calls simultaneously, before a completed-result cache has anything to reuse. ToolFuse addresses this cold-wave gap by coalescing active calls at a gateway between agents and tool handlers. Its contribution is a provenance-aware execution identity that establishes equivalence from versioned dependencies and execution context, rather than arguments alone. Under contention on an exclusive HPC node, 16 equivalent requests become one execution, reducing CPU time by 11.79x and makespan by 2.36x. Peak memory growth falls from 6.44 GiB to 0.53 GiB. Trace replay shows that sharing depends on call duration and arrival timing. For cheap calls, coalescing remains inactive with negligible overhead. ToolFuse admits only calls declared read-only, idempotent, deterministic, and closed-world, and prefers false misses over unsafe sharing.
+pdf: https://grc.iit.edu/papers/2026/yildirim-2026-toolfuse-4a7d.pdf
+poster: https://grc.iit.edu/papers/2026/yildirim-2026-toolfuse-4a7d-poster.pdf
 program: https://sc26.conference-program.com/presentation/?id=rpost306&sess=sess313
 
 ### Trigger-Gated Multimodal LLM Agents for In-situ Scientific Simulation Monitoring

@@ -1,8 +1,8 @@
 # Gnosis Research Center
 
-> Gnosis Research Center studies high-performance computing, memory systems, parallel I/O, and intelligent data management. The public record contains 367 publications, 31 projects (14 active), 47 member profiles (42 current), and 7 patents.
+> Gnosis Research Center studies high-performance computing, memory systems, parallel I/O, and intelligent data management. The public record contains 369 publications, 31 projects (14 active), 47 member profiles (42 current), and 7 patents.
 
-The publication record counts 339 publications from 1999 on; the 28 earlier records are kept in the Archive. Accepted and forthcoming publications may describe future events. Dates retain the precision recorded by their sources.
+The publication record counts 341 publications from 1999 on; the 28 earlier records are kept in the Archive. Accepted and forthcoming publications may describe future events. Dates retain the precision recorded by their sources.
 
 ## Public Collections
 

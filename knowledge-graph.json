@@ -2183,6 +2183,9 @@
       ],
       "publication": [
         {
+          "@id": "https://grc.iit.edu/gnosis/publications/song-2027-rethinking-tiered-memory-b21c/"
+        },
+        {
           "@id": "https://grc.iit.edu/gnosis/publications/fernandes-2026-gpuh5-9b21/"
         },
         {
@@ -2208,6 +2211,9 @@
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/pawar-2026-gnns-beyond-hbm-3f56/"
+        },
+        {
+          "@id": "https://grc.iit.edu/gnosis/publications/sun-2026-memory-bounded-scalable-2aab/"
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/hu-2026-improving-data-reuse-3e1f/"
@@ -3342,6 +3348,12 @@
         "https://xiaoyang-lu.github.io/"
       ],
       "publication": [
+        {
+          "@id": "https://grc.iit.edu/gnosis/publications/song-2027-rethinking-tiered-memory-b21c/"
+        },
+        {
+          "@id": "https://grc.iit.edu/gnosis/publications/sun-2026-memory-bounded-scalable-2aab/"
+        },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/hu-2026-improving-data-reuse-3e1f/"
         },
