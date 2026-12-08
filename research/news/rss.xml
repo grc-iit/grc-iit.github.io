@@ -7,7 +7,20 @@
     <language>en-us</language>
     <atom:link href="https://grc.iit.edu/research/news/rss.xml" rel="self" type="application/rss+xml"/>
     <ttl>60</ttl>
-    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>CLIO Agent 0.9.7.3 runs scientific work on HPC clusters</title>
+      <link>https://github.com/iowarp/clio-agent/releases/tag/v0.9.7.3</link>
+      <guid isPermaLink="true">https://grc.iit.edu/research/news/#2026-12-08-clio-agent-hpc-relay</guid>
+      <description>The December 8, 2026 release ships with clio-relay 2.0.0, the first stable relay, and CLIO Agent Marketplace 0.10.0. Through the relay, the agent finds what a cluster offers, sizes runs from pilot jobs, submits a job only after approval and opens live ParaView views, while pip install clio-agent now includes the Python ClioClient. The notes caution that its generality is not yet proven.</description>
+      <content:encoded>&lt;p&gt;The December 8, 2026 release ships with clio-relay 2.0.0, the first stable relay, and CLIO Agent Marketplace 0.10.0. Through the relay, the agent finds what a cluster offers, sizes runs from pilot jobs, submits a job only after approval and opens live ParaView views, while pip install clio-agent now includes the Python ClioClient. The notes caution that its generality is not yet proven.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://grc.iit.edu/research/news/#2026-12-08-clio-agent-hpc-relay&quot;&gt;Read this update at GRC&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <dc:creator>Gnosis Research Center</dc:creator>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      <category>software-drop</category>
+      <category>Release</category>
+      <category>AI agents</category>
+      <category>Workflows</category>
+    </item>
     <item>
       <title>CLIO, a framework for building AI agents for science, is formally launched at SC26</title>
       <link>https://grc.iit.edu/gnosis/articles/2026/12/07/clio-launch-at-sc26/</link>
@@ -65,8 +78,8 @@
       <title>GRC brings eleven works, a BoF and a SPOTTER-AI demo to SC26</title>
       <link>https://grc.iit.edu/sc26/</link>
       <guid isPermaLink="true">https://grc.iit.edu/research/news/#2026-10-04-grc-at-sc26</guid>
-      <description>At SC26 in Chicago, November 16 to 19, GRC will give six workshop talks, four posters and one paper, all on the SC26 page. Bogdan Nicolae and Jaime Cernuda will demo SPOTTER-AI live on Wednesday, November 18, 12:00 to 1:00 PM CST, at DOE booth #4829, demo station 2. &quot;Trigger, Render, Reason&quot; is in a livestreamed Papers in Conversation session closing with an author panel, and Anthony Kougkas will co-lead an HDF5 BoF with a CLIO demo.</description>
-      <content:encoded>&lt;p&gt;At SC26 in Chicago, November 16 to 19, GRC will give six workshop talks, four posters and one paper, all on the SC26 page. Bogdan Nicolae and Jaime Cernuda will demo SPOTTER-AI live on Wednesday, November 18, 12:00 to 1:00 PM CST, at DOE booth #4829, demo station 2. &amp;quot;Trigger, Render, Reason&amp;quot; is in a livestreamed Papers in Conversation session closing with an author panel, and Anthony Kougkas will co-lead an HDF5 BoF with a CLIO demo.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://grc.iit.edu/research/news/#2026-10-04-grc-at-sc26&quot;&gt;Read this update at GRC&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <description>At SC26 in Chicago, November 16 to 19, GRC presented six workshop talks, four posters and one paper, all on the SC26 page. Bogdan Nicolae and Jaime Cernuda demonstrated SPOTTER-AI live at the Department of Energy booth on November 18. &quot;Trigger, Render, Reason&quot; appeared in a livestreamed Papers in Conversation session that closed with an author panel, and Anthony Kougkas co-led an HDF5 BoF with a CLIO demo.</description>
+      <content:encoded>&lt;p&gt;At SC26 in Chicago, November 16 to 19, GRC presented six workshop talks, four posters and one paper, all on the SC26 page. Bogdan Nicolae and Jaime Cernuda demonstrated SPOTTER-AI live at the Department of Energy booth on November 18. &amp;quot;Trigger, Render, Reason&amp;quot; appeared in a livestreamed Papers in Conversation session that closed with an author panel, and Anthony Kougkas co-led an HDF5 BoF with a CLIO demo.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://grc.iit.edu/research/news/#2026-10-04-grc-at-sc26&quot;&gt;Read this update at GRC&lt;/a&gt;&lt;/p&gt;</content:encoded>
       <dc:creator>Gnosis Research Center</dc:creator>
       <pubDate>Sun, 04 Oct 2026 00:00:00 GMT</pubDate>
       <category>knowledge-sharing</category>
@@ -101,6 +114,20 @@
       <category>eScience</category>
       <category>AI agents</category>
       <category>Workflows</category>
+    </item>
+    <item>
+      <title>Xian-He Sun gives ICPP 2026 keynote on scaling and parallel processing</title>
+      <link>https://icpp2026.github.io/keynote-speakers/</link>
+      <guid isPermaLink="true">https://grc.iit.edu/research/news/#2026-09-29-icpp-keynote</guid>
+      <description>Xian-He Sun was the first of four keynote speakers at the 55th International Conference on Parallel Processing, held in Singapore from September 28 to October 1, 2026. His September 29 talk reexamined parallel processing in light of the AI scaling law and illustrated a data-centric methodology with Hermes, ChronoLog and IOWarp.</description>
+      <content:encoded>&lt;p&gt;Xian-He Sun was the first of four keynote speakers at the 55th International Conference on Parallel Processing, held in Singapore from September 28 to October 1, 2026. His September 29 talk reexamined parallel processing in light of the AI scaling law and illustrated a data-centric methodology with Hermes, ChronoLog and IOWarp.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://grc.iit.edu/research/news/#2026-09-29-icpp-keynote&quot;&gt;Read this update at GRC&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <dc:creator>Gnosis Research Center</dc:creator>
+      <pubDate>Tue, 29 Sep 2026 00:00:00 GMT</pubDate>
+      <category>knowledge-sharing</category>
+      <category>Keynote</category>
+      <category>ICPP</category>
+      <category>Computer architecture</category>
+      <category>Scientific data management</category>
     </item>
     <item>
       <title>GRC presents CLIO and ChronoLog posters at the 2026 NSF CSSI PI meeting</title>

@@ -1,6 +1,6 @@
 # Gnosis Research Center
 
-Public record digest: 31 projects, 47 member profiles, 369 publications, 7 patents.
+Public record digest: 31 projects, 47 member profiles, 370 publications, 7 patents.
 Unknown fields are identified as unknown. Bibliographic titles and abstracts reproduce the canonical public records.
 
 ## Projects
@@ -12,8 +12,8 @@ Readiness: research
 Start date: 2024-08-01
 title: IOWarp: Scientific AI, context, and data systems
 tagline: Scientific AI grounded in context, persistent memory, and scalable data systems
-shortDescription: IOWarp develops CLIO: scientific data and coding agents, shared tools, and a context runtime connecting AI-assisted research to real data and systems.
-abstract: IOWarp is GRC's research and engineering program behind CLIO, an open-source suite connecting scientific AI to data, software, and computing facilities. CLIO Agent supports scientific data work, CLIO Coder supports research software, CLIO Kit supplies tools and workflows, and CLIO Core manages context across memory and storage tiers. Each product has its own installation and guides.
+shortDescription: IOWarp develops CLIO: a scientific AI agent, shared tools, and a context runtime connecting AI-assisted research to real data and systems.
+abstract: IOWarp is GRC's research and engineering program behind CLIO, an open-source suite connecting scientific AI to data, software, and computing facilities. CLIO Agent is the application scientists work in, CLIO Kit supplies tools and workflows, and CLIO Core manages context across memory and storage tiers. Each product has its own installation and guides.
 evolution: IOWarp combines design lines from Hermes, LABIOS, ChronoLog, LabStor, and MegaMmap. Its Year 2 NSF report records CLIO builds on Ares, DeltaAI, Polaris, and Aurora, including a scalability demonstration on 512 Aurora nodes.
 Research areas: storage-systems, workflows, ai-ml-systems
 Team: Xian-He Sun. Role: PI. https://grc.iit.edu/center/team/xian-he-sun/
@@ -34,7 +34,14 @@ Team: Joe Lee. Role: researcher. https://grc.iit.edu/center/team/joe-lee/
 Team: Gerd Heber. Role: Co-PI. https://grc.iit.edu/center/team/gerd-heber/
 Team: Rajni Pawar. Role: researcher. https://grc.iit.edu/center/team/rajni-pawar/
 Team: Hua Xu. Role: researcher. https://grc.iit.edu/center/team/hua-xu/
-Release: CLIO Coder v0.8.0. Date: 2026-11-13. https://github.com/iowarp/clio-coder/releases/tag/v0.8.0
+Release: CLIO Agent Marketplace v0.10.2. Date: 2026-12-08. https://github.com/iowarp/clio-agent-marketplace/releases/tag/v0.10.2
+Release: CLIO Kit v2.14.0. Date: 2026-12-08. https://github.com/iowarp/clio-kit/releases/tag/v2.14.0
+Release: CLIO Relay v2.0.1. Date: 2026-12-08. https://github.com/iowarp/clio-relay/releases/tag/v2.0.1
+Release: GACT TUI v0.15.1. Date: 2026-12-08. https://github.com/iowarp/gact-tui/releases/tag/v0.15.1
+Release: CLIO Agent v0.9.7.3. Date: 2026-12-08. https://github.com/iowarp/clio-agent/releases/tag/v0.9.7.3
+Release: Jarvis-CD v1.9.31. Date: 2026-12-06. https://github.com/grc-iit/jarvis-cd/releases/tag/v1.9.31
+Release: CLIO Core v2.5.2. Date: 2026-11-28. https://github.com/iowarp/clio-core/releases/tag/v2.5.2
+Release: GACT TUI v0.14.0. Date: 2026-11-19. https://github.com/iowarp/gact-tui/releases/tag/v0.14.0
 Release: CLIO Agent Marketplace v0.8.0. Date: 2026-11-13. https://github.com/iowarp/clio-agent-marketplace/releases/tag/v0.8.0
 Release: GACT TUI v0.13.0. Date: 2026-11-13. https://github.com/iowarp/gact-tui/releases/tag/v0.13.0
 Release: CLIO Kit v2.12.7. Date: 2026-11-13. https://github.com/iowarp/clio-kit/releases/tag/v2.12.7
@@ -45,21 +52,17 @@ Release: CLIO Agent v0.9.6.6. Date: 2026-11-12. https://github.com/iowarp/clio-a
 Release: GACT TUI v0.12.2. Date: 2026-11-12. https://github.com/iowarp/gact-tui/releases/tag/v0.12.2
 Release: CLIO Core v2.4.1. Date: 2026-11-11. https://github.com/iowarp/clio-core/releases/tag/v2.4.1
 Release: CLIO Kit v2.12.3. Date: 2026-11-11. https://github.com/iowarp/clio-kit/releases/tag/v2.12.3
-Release: CLIO Coder v0.7.0. Date: 2026-11-09. https://github.com/iowarp/clio-coder/releases/tag/v0.7.0
-Release: CLIO Coder v0.6.9. Date: 2026-11-06. https://github.com/iowarp/clio-coder/releases/tag/v0.6.9
 Release: CLIO Agent v0.9.5.1. Date: 2026-10-29. https://github.com/iowarp/clio-agent/releases/tag/v0.9.5.1
 Release: GACT TUI v0.11.3. Date: 2026-10-28. https://github.com/iowarp/gact-tui/releases/tag/v0.11.3
 Release: CLIO Agent Marketplace v0.7.0. Date: 2026-10-28. https://github.com/iowarp/clio-agent-marketplace/releases/tag/v0.7.0
 Release: CLIO Kit v2.11.1. Date: 2026-10-28. https://github.com/iowarp/clio-kit/releases/tag/v2.11.1
 Release: CLIO Agent Marketplace v0.6.13. Date: 2026-10-21. https://github.com/iowarp/clio-agent-marketplace/releases/tag/v0.6.13
 Release: CLIO Core v2.3.2. Date: 2026-10-16. https://github.com/iowarp/clio-core/releases/tag/v2.3.2
-Release: CLIO Coder v0.6.1. Date: 2026-10-04. https://github.com/iowarp/clio-coder/releases/tag/v0.6.1
 Release: CLIO Agent v0.9.5-beta.2 (prerelease). Date: 2026-10-04. https://github.com/iowarp/clio-agent/releases/tag/v0.9.5-beta.2
 Release: GACT TUI v0.11.3-beta.4 (prerelease). Date: 2026-10-04. https://github.com/iowarp/gact-tui/releases/tag/v0.11.3-beta.4
 Release: CLIO Agent Marketplace v0.6.10. Date: 2026-10-02. https://github.com/iowarp/clio-agent-marketplace/releases/tag/v0.6.10
 Release: CLIO Agent v0.9.4.24. Date: 2026-10-01. https://github.com/iowarp/clio-agent/releases/tag/v0.9.4.24
 Release: GACT TUI v0.11.2.25. Date: 2026-10-01. https://github.com/iowarp/gact-tui/releases/tag/v0.11.2.25
-Release: CLIO Web Search v0.3.1. Date: 2026-09-20. https://github.com/iowarp/clio-web-search/releases/tag/v0.3.1
 Release: CLIO Kit v2.10.6. Date: 2026-08-28. https://github.com/iowarp/clio-kit/releases/tag/v2.10.6
 Release: Jarvis-CD v1.8.1. Date: 2026-08-28. https://github.com/grc-iit/jarvis-cd/releases/tag/v1.8.1
 Release: CLIO Relay v1.6.8. Date: 2026-08-21. https://github.com/iowarp/clio-relay/releases/tag/v1.6.8
@@ -92,6 +95,7 @@ Team: Shivalika Chaudhary. Role: student. https://grc.iit.edu/center/team/shival
 Team: Hariharan Devarajan. Role: researcher. https://grc.iit.edu/center/team/hariharan-devarajan/
 Team: Neeraj Rajesh. Role: researcher. https://grc.iit.edu/center/team/neeraj-rajesh/
 Team: Luke Logan. Role: researcher. https://grc.iit.edu/center/team/luke-logan/
+Release: ChronoLog v3.6.0. Date: 2026-11-25. https://github.com/grc-iit/chronolog/releases/tag/v3.6.0
 Release: ChronoLog v3.5.0. Date: 2026-11-12. https://github.com/grc-iit/chronolog/releases/tag/v3.5.0
 Release: ChronoLog v3.4.0. Date: 2026-11-05. https://github.com/grc-iit/chronolog/releases/tag/v3.4.0
 Release: ChronoLog v3.3.0. Date: 2026-10-15. https://github.com/grc-iit/chronolog/releases/tag/v3.3.0
@@ -112,6 +116,40 @@ Release: ChronoLog 1.0.0 (prerelease). Date: 2024-06-06. https://github.com/grc-
 Award: NSF OAC-2104013. https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2104013
 Source: https://github.com/grc-iit/chronolog
 Documentation: https://chronolog.dev/docs/
+
+### PORTUS
+URL: https://grc.iit.edu/research/projects/portus/
+Lifecycle: active
+Readiness: research
+Start date: 2026-08-01
+Program: doe-genesis
+title: PORTUS: Automatic Performance Portability for Distributed Scientific Workflows on the Genesis Mission Platform
+tagline: Workflow porting and performance tuning with PNNL
+shortDescription: A DOE Genesis Mission project led by Pacific Northwest National Laboratory that ports scientific workflows to HPC systems and tunes where their tasks and data run. GRC contributes workflow performance research and CLIO.
+abstract: PORTUS ports a scientific workflow to an HPC system and tunes where its tasks and data run. Pacific Northwest National Laboratory leads the project with partners including Princeton Plasma Physics Laboratory, Oak Ridge National Laboratory, Hewlett Packard Enterprise and Iowa State University. GRC's part covers performance models for producer and consumer dataflow and a storage model for data placement. CLIO from IOWarp supplies agent-facing context and data services.
+evolution: PORTUS continues the partnership between GRC and Pacific Northwest National Laboratory that began with a PNNL subcontract under the DOE Orchestration for Distributed & Data-Intensive Scientific Exploration program, which produced DaYu, a semantic I/O analysis tool for HDF5 workflows.
+Research areas: workflows, io-systems, ai-ml-systems
+Team: Nathan Tallent. Role: PI. https://grc.iit.edu/center/team/nathan-tallent/
+Team: Xian-He Sun. Role: lead. https://grc.iit.edu/center/team/xian-he-sun/
+Team: Anthony Kougkas. Role: lead. https://grc.iit.edu/center/team/anthony-kougkas/
+Team: Xiaoyang Lu. Role: researcher. https://grc.iit.edu/center/team/xiaoyang-lu/
+Team: Luke Logan. Role: researcher. https://grc.iit.edu/center/team/luke-logan/
+
+### SPOTTER-AI
+URL: https://grc.iit.edu/research/projects/spotter-ai/
+Lifecycle: active
+Readiness: research
+Start date: 2026-08-01
+Program: doe-genesis
+title: SPOTTER-AI: Scientific Provenance-Oriented Threat Tracing and Attribution for Genesis Workflows
+tagline: Provenance and threat attribution for Genesis workflows with Argonne
+shortDescription: A DOE Genesis Mission project led by Argonne National Laboratory that captures provenance across scientific workflows and traces and attributes threats to their data and results. GRC contributes CLIO from IOWarp.
+abstract: SPOTTER-AI builds provenance capture and forensic attribution for workflows running on the Genesis Mission platform. Argonne National Laboratory leads the project with partners including Oak Ridge National Laboratory, Hewlett Packard Enterprise, Exabyte (Mat3ra), and Illinois Tech. GRC contributes CLIO Core, CLIO Kit, and CLIO Agent from IOWarp.
+Research areas: workflows, ai-ml-systems, data-systems
+Team: Bogdan Nicolae. Role: PI. https://grc.iit.edu/center/team/bogdan-nicolae/
+Team: Anthony Kougkas. Role: lead. https://grc.iit.edu/center/team/anthony-kougkas/
+Team: Xian-He Sun. Role: researcher. https://grc.iit.edu/center/team/xian-he-sun/
+Team: Jaime Cernuda Garcia. Role: researcher. https://grc.iit.edu/center/team/jaime-cernuda/
 
 ### Hermes
 URL: https://grc.iit.edu/research/projects/hermes/
@@ -247,40 +285,6 @@ Release: DLIO Benchmark v2.0.1. Date: 2025-10-28. https://github.com/argonne-lcf
 Award: LLNL A26-0059.
 Award: ANL 3J-60004-0013A.
 
-### Portus
-URL: https://grc.iit.edu/research/projects/portus/
-Lifecycle: active
-Readiness: research
-Start date: 2026-08-01
-Program: doe-genesis
-title: Portus: Automatic Performance Portability for Distributed Scientific Workflows on the Genesis Mission Platform
-tagline: Workflow porting and performance tuning with PNNL
-shortDescription: A DOE Genesis Mission project led by Pacific Northwest National Laboratory that ports scientific workflows to HPC systems and tunes where their tasks and data run. GRC contributes workflow performance research and CLIO.
-abstract: Portus ports a scientific workflow to an HPC system and tunes where its tasks and data run. GRC's part covers performance models for producer and consumer dataflow and a storage model for data placement. CLIO from IOWarp supplies agent-facing context and data services.
-evolution: Portus continues the partnership between GRC and Pacific Northwest National Laboratory that began with a PNNL subcontract under the DOE Orchestration for Distributed & Data-Intensive Scientific Exploration program, which produced DaYu, a semantic I/O analysis tool for HDF5 workflows.
-Research areas: workflows, io-systems, ai-ml-systems
-Team: Nathan Tallent. Role: PI. https://grc.iit.edu/center/team/nathan-tallent/
-Team: Anthony Kougkas. Role: lead. https://grc.iit.edu/center/team/anthony-kougkas/
-Team: Xian-He Sun. Role: lead. https://grc.iit.edu/center/team/xian-he-sun/
-Team: Xiaoyang Lu. Role: researcher. https://grc.iit.edu/center/team/xiaoyang-lu/
-Team: Luke Logan. Role: researcher. https://grc.iit.edu/center/team/luke-logan/
-
-### SPOTTER-AI
-URL: https://grc.iit.edu/research/projects/spotter-ai/
-Lifecycle: active
-Readiness: research
-Start date: 2026-08-01
-Program: doe-genesis
-title: SPOTTER-AI: Scientific Provenance-Oriented Threat Tracing and Attribution for Genesis Workflows
-tagline: Provenance and threat attribution for Genesis workflows with Argonne
-shortDescription: A DOE Genesis Mission project led by Argonne National Laboratory that captures provenance across scientific workflows and traces and attributes threats to their data and results. GRC contributes CLIO from IOWarp.
-abstract: SPOTTER-AI builds provenance capture and forensic attribution for workflows running on the Genesis Mission platform. Argonne National Laboratory leads the project with partners including Oak Ridge National Laboratory, Hewlett Packard Enterprise, and Illinois Tech. GRC contributes CLIO Core, CLIO Kit, CLIO Agent, and CLIO Coder from IOWarp.
-Research areas: workflows, ai-ml-systems, data-systems
-Team: Bogdan Nicolae. Role: PI. https://grc.iit.edu/center/team/bogdan-nicolae/
-Team: Anthony Kougkas. Role: lead. https://grc.iit.edu/center/team/anthony-kougkas/
-Team: Xian-He Sun. Role: lead. https://grc.iit.edu/center/team/xian-he-sun/
-Team: Jaime Cernuda Garcia. Role: researcher. https://grc.iit.edu/center/team/jaime-cernuda/
-
 ### WisIO
 URL: https://grc.iit.edu/research/projects/wisio/
 Lifecycle: active
@@ -297,6 +301,7 @@ Team: Xian-He Sun. Role: Co-PI. https://grc.iit.edu/center/team/xian-he-sun/
 Team: Kathryn Mohror. Role: partner. https://grc.iit.edu/center/team/kathryn-mohror/
 Team: Hariharan Devarajan. Role: researcher. https://grc.iit.edu/center/team/hariharan-devarajan/
 Team: Izzet Yildirim. Role: researcher. https://grc.iit.edu/center/team/izzet-yildirim/
+Release: WisIO v0.2.3. Date: 2026-11-14. https://github.com/grc-iit/wisio/releases/tag/v0.2.3
 Release: WisIO v0.2.2. Date: 2026-09-30. https://github.com/grc-iit/wisio/releases/tag/v0.2.2
 Release: WisIO v0.2.1. Date: 2026-09-29. https://github.com/grc-iit/wisio/releases/tag/v0.2.1
 Release: WisIO v0.2.0. Date: 2026-07-29. https://github.com/grc-iit/wisio/releases/tag/v0.2.0
@@ -597,7 +602,7 @@ URL: https://grc.iit.edu/center/team/anthony-kougkas/
 Membership: current
 Title: Associate Research Professor, Illinois Tech · Guest Research Faculty, Argonne National Lab
 Leadership: Co-Founder & Executive Director
-Biography: Anthony Kougkas is an Associate Research Professor of Computer Science and the Co-Founder and Executive Director of the Gnosis Research Center at Illinois Institute of Technology, and Guest Research Faculty at Argonne National Laboratory. He serves as Co-Chair of AI and Research Infrastructure on IIT's Research Innovation Council. His work sits at the intersection of high-performance I/O, scientific data systems, AI infrastructure, and agentic software for research workflows. He builds runtimes, benchmarks, and AI tools that connect large-scale storage and scientific data formats with agents that inspect data, reason over evidence, interact with HPC systems, and preserve provenance. His recent work includes the IOWarp and CLIO ecosystem for context-aware scientific computing, with CLIO Agent for autonomous data management, CLIO Kit for MCP-based HPC and data tools, and CLIO Researcher for reproducible I/O experimentation; LABIOS for label-based agent I/O; and agentic survey infrastructure for gathering community requirements. Earlier he architected Hermes, ChronoLog, and DTIO. He has published more than 60 peer-reviewed papers, is an inventor on a U.S. patent on label-based data representation for I/O, and received the Karsten Schwan Best Paper Award (HPDC 2019) and the CCGrid Best Paper Award (2021). The MLPerf Storage benchmark (MLCommons) is built on DLIO, which he co-authored. He was General Vice Chair of SSDBM 2025 and Program Co-Chair of PDSW at SC (2024-2025), with TPC service at HPDC, IPDPS, CLUSTER, CCGrid, and SC.
+Biography: Anthony Kougkas is an Associate Research Professor of Computer Science and the Co-Founder and Executive Director of the Gnosis Research Center at Illinois Institute of Technology, and Guest Research Faculty at Argonne National Laboratory. He serves as Co-Chair of AI and Research Infrastructure on IIT's Research Innovation Council. His work sits at the intersection of high-performance I/O, scientific data systems, AI infrastructure, and agentic software for research workflows. He builds runtimes, benchmarks, and AI tools that connect large-scale storage and scientific data formats with agents that inspect data, reason over evidence, interact with HPC systems, and preserve provenance. His recent work includes the IOWarp and CLIO ecosystem for context-aware scientific computing, with CLIO Agent for autonomous data management and CLIO Kit for MCP-based HPC and data tools; LABIOS for label-based agent I/O; and agentic survey infrastructure for gathering community requirements. Earlier he architected Hermes, ChronoLog, and DTIO. He has published more than 60 peer-reviewed papers, is an inventor on a U.S. patent on label-based data representation for I/O, and received the Karsten Schwan Best Paper Award (HPDC 2019) and the CCGrid Best Paper Award (2021). The MLPerf Storage benchmark (MLCommons) is built on DLIO, which he co-authored. He was General Vice Chair of SSDBM 2025 and Program Co-Chair of PDSW at SC (2024-2025), with TPC service at HPDC, IPDPS, CLUSTER, CCGrid, and SC.
 Research interests: Agentic AI for Systems, Context Engineering, Parallel and Distributed I/O, HPC Storage Systems, Intelligent I/O Buffering, Storage Semantics and Data Labels, Deep Learning I/O, Computational Storage, Data-Centric Middleware, Scientific Workflow Optimization
 scholar: https://scholar.google.com/citations?user=hiNO0EEAAAAJ
 orcid: https://orcid.org/0000-0003-3943-663X
@@ -699,7 +704,8 @@ github: https://github.com/bnicolae
 URL: https://grc.iit.edu/center/team/ainara-garcia/
 Membership: current
 Title: PhD Student
-Biography: Ainara Garcia is a PhD student in the Department of Computer Science at Illinois Institute of Technology and a member of the Gnosis Research Center. She earned a BS in Computer Engineering from Clemson University and works under the guidance of Xian-He Sun and Bogdan Nicolae.
+Biography: Ainara Garcia is a PhD student in the Department of Computer Science at Illinois Institute of Technology and a member of the Gnosis Research Center. She earned a BS in Computer Engineering from Clemson University and works under the guidance of Xian-He Sun and Bogdan Nicolae. She works on MPI4AI, the NSF project (award OAC-2514056) led at Illinois Tech by Bogdan Nicolae that extends Open MPI with GPU communication and collective operations for AI workloads.
+Research interests: MPI, GPU Communication, AI at Scale
 github: https://github.com/ainarag
 
 ### Alexander Ichetovkin
@@ -1097,8 +1103,9 @@ Authors: R. Pawar; L. Logan; J. Cernuda; X.-H. Sun; A. Kougkas
 Venue: 22nd IEEE International Conference on eScience (eScience 2026)
 Date: 2026-09
 Type: Conference
-Status: presented
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/escience70237.2026.00045
+pages: 319–327
 Abstract: LLM agents are now a primary interface to data repositories, but they locate files by issuing speculative regex queries through glob, grep, and file reads, creating a guess-and-check loop that is expensive in tool calls and tokens and ignores metadata embedded in scientific file formats. We present Acropolis, a semantic search system that augments a tiered filesystem with adaptive-depth content indexing and exposes it to agents through a typed natural-language interface. Acropolis provides a transparent file-summary operator in the I/O ingest path with content-addressable idempotency, a pluggable search-backend abstraction for lexical, vector, and graph engines, and an MCP server for compatible agents. On a 70-query CMIP6 retrieval benchmark, an agent using Acropolis matches the shell-tool baseline on retrieval accuracy while substantially reducing tool and backend calls per query and LLM token consumption.
 Projects: iowarp, labios
 pdf: https://grc.iit.edu/papers/2026/pawar-2026-acropolis-1f2a.pdf
@@ -1109,8 +1116,9 @@ Authors: K. Bateman; J. Cernuda; L. Logan; B. Nicolae; F. Cappello; X.-H. Sun; A
 Venue: 22nd IEEE International Conference on eScience (eScience 2026)
 Date: 2026-09
 Type: Conference
-Status: presented
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/escience70237.2026.00052
+pages: 375–383
 Abstract: Multi-agent large language model (LLM) workflows are increasingly deployed for complex, multi-step computational tasks. Yet the fault tolerance of these systems (how individual agents respond to malformed inputs, tool failures, and subtle numerical errors) remains poorly characterized. We present the Agent Error Simulator (AES), a benchmark framework that evaluates LLM agent fault tolerance through controlled, declarative fault injection. AES intercepts agent-to-model HTTP traffic via a transparent proxy, injecting three categories of faults (format, logic, and tool call) at configurable points in a hierarchical planner-worker-aggregator workflow. We evaluate four models spanning 2B–32B parameters (Qwen2.5-Coder 32B, Gemma4 27B, Mistral 7B, and Granite4 2B) across 194 jobs organized into 10 test groups covering baseline behavior, multi-error injection, workflow scale, context pressure, compaction, and detection timing. Our results reveal a model-size-dependent logic error recovery threshold between 7B and 27B parameters; universal catastrophic failure under aggregator-level logic injection; and model-specific aggregator arithmetic deficits that interact with injected faults in non-obvious ways. We release the benchmark suite, injection tooling, and result data to support reproducible multi-agent fault tolerance research.
 Projects: dtio
 pdf: https://grc.iit.edu/papers/2026/bateman-2026-agent-error-simulator-3c7d.pdf
@@ -1121,8 +1129,9 @@ Authors: I. Yildirim; X.-H. Sun; A. Kougkas
 Venue: 22nd IEEE International Conference on eScience (eScience 2026)
 Date: 2026-09
 Type: Conference
-Status: presented
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/escience70237.2026.00040
+pages: 271–280
 Abstract: LLM agents on scientific data tasks spend most of their session wall time inside tool calls reading data from storage. Yet before each tool call, the agent reasons in a thinking phase, during which the storage layer sits idle and the next tool's files begin to surface in the reasoning. Exploiting this is hard: the agent rarely names complete paths, so those files must be inferred and then staged before the tool fires. We present AgentStage, which reads the streaming reasoning and the agent's filesystem probes to identify those files, then stages them into fast local storage with in-flight decompression so the tool's reads land hot. We evaluate AgentStage on three curated I/O-bearing scientific tasks and one data-intensive task from each of three community benchmarks (MLE-bench, KramaBench, DSBench), across four reasoning models (three closed-weight, one open-weight). Under a paired trajectory-replay protocol that fixes each agent's tool sequence and varies only cold versus staged execution, AgentStage delivers an average 1.74× end-to-end speedup on the curated tasks, up to 2.34× per run. On the three community benchmarks, AgentStage delivers up to 1.36× speedup. The results show that thinking-phase staging helps when I/O share is high and prefetch completes within the thinking window, while compute-bound or many-file workloads see smaller gains. We show both conditions can be estimated before any staging run, so AgentStage's benefit is predictable in advance. AgentStage adds negligible LLM-side overhead and needs no per-model or per-task tuning.
 Projects: iowarp
 pdf: https://grc.iit.edu/papers/2026/yildirim-2026-agentstage-7c4a.pdf
@@ -1147,19 +1156,22 @@ Authors: H. Devarajan; S. Neuwirth; C. Wang; R. A. O. Sinurat; N. Rajesh; J. Lof
 Venue: 8th Workshop on Programming and Performance Visualization Tools (ProTools 2026), held in conjunction with SC26
 Date: 2026-11
 Type: Workshop
-Status: accepted
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/SCW72768.2026.00136
+pages: 906–917
 program: https://sc26.conference-program.com/presentation/?id=ws_prot105&sess=sess131
 
 ### DataFlowDrs: Automating Performance Optimization of Data Flow Within HPC Workflows
 URL: https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/
 Authors: N. R. Tallent; M. Tang; J. Firoz; Z. Peng; L. Guo; A. Kougkas; X.-H. Sun
 Venue: IEEE Transactions on Parallel and Distributed Systems
-Date: 2026
+Date: 2026-12
 Type: Journal
 Status: published
 DOI: https://doi.org/10.1109/TPDS.2026.3722592
-pages: 1–18
+volume: 37
+number: 12
+pages: 2619–2636
 
 ### Extending I/O Observability to Explainability for Targeted Optimization
 URL: https://grc.iit.edu/gnosis/publications/rajesh-2026-io-observability-explainability-2bb9/
@@ -1167,7 +1179,7 @@ Authors: N. Rajesh; S. Neuwirth; J. Lofstead; A. Kougkas; X.-H. Sun; N. Dryden; 
 Venue: International Conference for High Performance Computing, Networking, Storage, and Analysis (SC 2026)
 Date: 2026-11
 Type: Poster
-Status: accepted
+Status: presented
 DOI: unknown
 program: https://sc26.conference-program.com/presentation/?id=rpost229&sess=sess313
 
@@ -1177,8 +1189,9 @@ Authors: I. Yildirim; X.-H. Sun; A. Kougkas
 Venue: 11th International Parallel Data Systems Workshop (PDSW 2026), held in conjunction with SC26
 Date: 2026-11
 Type: Workshop
-Status: accepted
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/SCW72768.2026.00303
+pages: 2641–2652
 Abstract: GPUDirect Storage (GDS) copies NVMe data into GPU memory, bypassing the CPU data path and the identity linking an operation to the device work it causes. To our knowledge, no external GDS tool attributes a device command to its causing application operation: cuFile stops at the call, counters report only aggregates, and time-based matching fails once submission is asynchronous, even at one operation in flight. We present GDSight, which attributes each NVMe command to the operation that caused it, whether it entered cuFile or fell back to POSIX. Using eBPF, it matches commands by timing and by physical address, and only address survives asynchrony. On unmodified KvikIO, NIXL and HDF5 we pin pathologies to their cause: a silent bypass cuFile's counters miss, 4× device amplification, and 22× tail inflation. We show that each diagnosis resolves to a measured intervention, worth up to 17× where throughput is the limit, or none.
 pdf: https://grc.iit.edu/papers/2026/yildirim-2026-gdsight-4e6a.pdf
 code: https://github.com/izzet/gdsight
@@ -1191,7 +1204,7 @@ Authors: R. Pawar; L. Logan; X.-H. Sun; A. Kougkas
 Venue: International Conference for High Performance Computing, Networking, Storage, and Analysis (SC 2026)
 Date: 2026-11
 Type: Poster
-Status: accepted
+Status: presented
 DOI: unknown
 program: https://sc26.conference-program.com/presentation/?id=rpost258&sess=sess313
 
@@ -1201,10 +1214,21 @@ Authors: J. Fernandes; L. Logan; X.-H. Sun; A. Kougkas
 Venue: 11th International Parallel Data Systems Workshop (PDSW 2026), held in conjunction with SC26
 Date: 2026-11
 Type: Workshop
-Status: accepted
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/SCW72768.2026.00298
+pages: 2596–2604
 Abstract: I/O is a bottleneck in GPU-accelerated science, yet scientific data-format libraries run only on the host. A kernel cannot write where its data lives: it must exit and copy its array before HDF5 can run, so the write point becomes a kernel boundary. Systems that let a GPU initiate I/O give up the data model, emitting flat, untyped byte ranges. We present GPUH5, a GPU-first I/O library for persistent kernels. It keeps HDF5's hierarchical paths and chunked arrays, replacing the container format with a key-value store, so the host precomputes every chunk's key and an in-kernel write reduces to enqueuing a pointer, light enough that the producer holds 98.8% achieved occupancy. On a single-GPU Gray-Scott simulation writing 380 snapshots to NVMe, GPUH5 hides 96% of the I/O its synchronous twin exposes, finishing 1.9× faster than default HDF5.
 program: https://sc26.conference-program.com/presentation/?id=ws_pdsw111&sess=sess129
+
+### HyPIM: Accelerating Hyperbolic Machine Learning via Processing-In-Memory
+URL: https://grc.iit.edu/gnosis/publications/wu-2026-hypim-pim-a7e3/
+Authors: Jinlin Wu; F. Ozdaban; S. Sadhasivam; X. Lu; Y. Guo; M. Zhou
+Venue: Cross-disciplinary Conference on Memory-Centric Computing (CCMCC 2026)
+Date: 2026-10
+Type: Conference
+Status: presented
+DOI: unknown
+program: https://ccmcc.eclectx.org/program.html
 
 ### I/O Analysis is All You Need: An I/O Analysis for Long-Sequence Attention
 URL: https://grc.iit.edu/gnosis/publications/lu-2026-io-analysis-b2c3/
@@ -1240,8 +1264,8 @@ Authors: L. Hu; X. Lu; X.-H. Sun; P. Jiang
 Venue: 35th International Conference on Parallel Architectures and Compilation Techniques (PACT 2026)
 Date: 2026-10
 Type: Conference
-Status: accepted
-DOI: https://doi.org/10.1145/3838684.3846855
+Status: presented
+DOI: unknown
 pdf: https://grc.iit.edu/papers/2026/hu-2026-improving-data-reuse-3e1f.pdf
 program: https://pact2026.github.io/program/#papers
 
@@ -1280,8 +1304,9 @@ Authors: H. Devarajan; R. A. O. Sinurat; I. Yildirim; O. Kogiou; A. Marathe; N. 
 Venue: 8th Workshop on Programming and Performance Visualization Tools (ProTools 2026), held in conjunction with SC26
 Date: 2026-11
 Type: Workshop
-Status: accepted
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/SCW72768.2026.00135
+pages: 894–905
 pdf: https://grc.iit.edu/papers/2026/devarajan-2026-orion-1c17.pdf
 program: https://sc26.conference-program.com/presentation/?id=ws_prot104&sess=sess131
 
@@ -1318,8 +1343,9 @@ Authors: H. Xu; J. Cernuda; A. Kougkas; X.-H. Sun; A. Gainaru; S. Klasky; M. Tau
 Venue: 22nd IEEE International Conference on eScience (eScience 2026)
 Date: 2026-09
 Type: Conference
-Status: presented
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/escience70237.2026.00053
+pages: 384–392
 Abstract: Scientific simulations produce increasingly large datasets that surpass practical limits for frequent input and output operations. Although performing analysis directly as data is produced (in situ) can mitigate this problem, embedding such analysis routines into complex scientific codes is often impractical or inflexible. We address this by introducing derived quantity operators that provide a modular and pluggable framework within high-level I/O libraries, enabling sophisticated in situ analysis to be performed transparently during data output with minimal modifications to the host application. The operators bind to persistent hierarchical storage through operator-declared metadata, allowing cross-timestep and cross-run analysis to be carried out seamlessly within the I/O path. We demonstrate the capabilities of our operators by integrating correctness validation and important scientific metrics, traditionally executed after simulation runs, directly into the I/O pathway as derived quantities. Our implementation illustrates how complex, non-mathematical analyses such as runtime validation can be efficiently performed during simulation, enabling early detection of errors. Our work broadens the range of in situ analyses achievable through derived quantity operators, promoting more flexible, intelligent, and reliable scientific workflows.
 Projects: iowarp, coeus
 pdf: https://grc.iit.edu/papers/2026/xu-2026-rich-io-centric-derived-quantity-8c30.pdf
@@ -1330,7 +1356,7 @@ Authors: I. Yildirim; X.-H. Sun; A. Kougkas
 Venue: International Conference for High Performance Computing, Networking, Storage, and Analysis (SC 2026)
 Date: 2026-11
 Type: Poster
-Status: accepted
+Status: presented
 DOI: unknown
 Abstract: Scientific workflows increasingly run as fleets of LLM agents analysing immutable datasets. On a shared compute node, independent staging repeats source reads and creates storage contention, while each job discovers its inputs during reasoning. StageOnce coordinates these speculative path predictions through a node-local daemon, coalescing concurrent misses into one immutable copy while preserving dataset versions and private outputs. Tools read staged inputs directly from the filesystem, without per-read coordination. Recorded-session replays in genomics and astronomy on SSD and HDD backends reduce fleet makespan by 31-51% at 12 concurrent jobs against independent staging. Logical staging remains one copy across every tested fleet size. An ablation isolates speculation, which reduces makespan by 8-49% against reactive shared caching. StageOnce beats independent staging when fleet demand exceeds what reasoning windows can hide and reuse amortises coordination overhead, while smaller working sets can make direct reads or prologue bulk copies preferable.
 pdf: https://grc.iit.edu/papers/2026/yildirim-2026-stageonce-6b8e.pdf
@@ -1343,7 +1369,7 @@ Authors: I. Yildirim; X.-H. Sun; A. Kougkas
 Venue: International Conference for High Performance Computing, Networking, Storage, and Analysis (SC 2026)
 Date: 2026-11
 Type: Poster
-Status: accepted
+Status: presented
 DOI: unknown
 Abstract: Scientific workflows increasingly run as fleets of LLM agents analysing immutable datasets. Independent agents can issue equivalent expensive read-only tool calls simultaneously, before a completed-result cache has anything to reuse. ToolFuse addresses this cold-wave gap by coalescing active calls at a gateway between agents and tool handlers. Its contribution is a provenance-aware execution identity that establishes equivalence from versioned dependencies and execution context, rather than arguments alone. Under contention on an exclusive HPC node, 16 equivalent requests become one execution, reducing CPU time by 11.79x and makespan by 2.36x. Peak memory growth falls from 6.44 GiB to 0.53 GiB. Trace replay shows that sharing depends on call duration and arrival timing. For cheap calls, coalescing remains inactive with negligible overhead. ToolFuse admits only calls declared read-only, idempotent, deterministic, and closed-world, and prefers false misses over unsafe sharing.
 pdf: https://grc.iit.edu/papers/2026/yildirim-2026-toolfuse-4a7d.pdf
@@ -1356,7 +1382,7 @@ Authors: H. Xu; J. Cernuda; A. Kougkas; A. Gainaru; S. Klasky; X.-H. Sun; J. Lof
 Venue: 11th International Parallel Data Systems Workshop (PDSW 2026), held in conjunction with SC26
 Date: 2026-11
 Type: WIP
-Status: accepted
+Status: presented
 DOI: unknown
 program: https://sc26.conference-program.com/presentation/?id=ws_pdswwip113&sess=sess129
 
@@ -1366,8 +1392,9 @@ Authors: H. Xu; J. Cernuda; A. Gainaru; S. Klasky; A. Kougkas; X.-H. Sun
 Venue: International Conference for High Performance Computing, Networking, Storage, and Analysis (SC 2026)
 Date: 2026-11
 Type: Conference
-Status: accepted
-DOI: unknown
+Status: published
+DOI: https://doi.org/10.1109/SC51908.2026.00107
+pages: 1735–1752
 Abstract: Scientific simulations on leadership-class HPC systems routinely waste millions of core-hours producing invalid results, yet no tool monitors whether a running simulation computes valid science. We call this blind spot dark waste: simulations that run to completion while computing the wrong answer. We present Vigil, which couples deterministic science-aware triggers with multimodal LLM confirmation through a trigger-render-reason pipeline. Vigil instruments simulations with lightweight checks on derived-quantity operators and regions of interest; when a check detects a potential anomaly, the flagged data is rendered and analyzed by a multimodal model to assess scientific validity. Upon confirming invalid behavior, Vigil can terminate or restart the simulation from a checkpoint, preventing further expenditure on dark waste. We evaluate Vigil across four codes spanning numerical instability, pattern dynamics, turbulence dissipation, and molecular-dynamics failures. Vigil detects every deliberately configured failure with zero false positives and supplies an actionable semantic verdict for each alert.
 Projects: iowarp, coeus
 artifact: https://doi.org/10.5281/zenodo.21844551
@@ -1379,7 +1406,7 @@ Authors: J. Teves; C. Brinker; A. Kougkas; A. Gainaru; S. Klasky; X.-H. Sun; J. 
 Venue: 11th International Parallel Data Systems Workshop (PDSW 2026), held in conjunction with SC26
 Date: 2026-11
 Type: WIP
-Status: accepted
+Status: presented
 DOI: unknown
 program: https://sc26.conference-program.com/presentation/?id=ws_pdswwip105&sess=sess129
 

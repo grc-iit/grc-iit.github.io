@@ -16,6 +16,11 @@
       "jobTitle": "PhD Student",
       "affiliation": "Gnosis Research Center, Illinois Institute of Technology",
       "image": "https://grc.iit.edu/img/members/agarcia.webp",
+      "knowsAbout": [
+        "MPI",
+        "GPU Communication",
+        "AI at Scale"
+      ],
       "sameAs": [
         "https://github.com/ainarag"
       ],
@@ -115,6 +120,9 @@
       ],
       "publication": [
         {
+          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
+        },
+        {
           "@id": "https://grc.iit.edu/gnosis/publications/fernandes-2026-gpuh5-9b21/"
         },
         {
@@ -161,9 +169,6 @@
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/chitty-venkata-2026-pagedeviction-3f8a/"
-        },
-        {
-          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/tang-2025-s3-roofline-c7bd/"
@@ -1515,10 +1520,10 @@
       ],
       "publication": [
         {
-          "@id": "https://grc.iit.edu/gnosis/publications/tang-2026-dataflow-workflow-b4e1/"
+          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
         },
         {
-          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
+          "@id": "https://grc.iit.edu/gnosis/publications/tang-2026-dataflow-workflow-b4e1/"
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/tang-2025-s3-roofline-c7bd/"
@@ -1715,10 +1720,10 @@
       ],
       "publication": [
         {
-          "@id": "https://grc.iit.edu/gnosis/publications/tang-2026-dataflow-workflow-b4e1/"
+          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
         },
         {
-          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
+          "@id": "https://grc.iit.edu/gnosis/publications/tang-2026-dataflow-workflow-b4e1/"
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/tang-2025-s3-roofline-c7bd/"
@@ -2186,6 +2191,9 @@
           "@id": "https://grc.iit.edu/gnosis/publications/song-2027-rethinking-tiered-memory-b21c/"
         },
         {
+          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
+        },
+        {
           "@id": "https://grc.iit.edu/gnosis/publications/fernandes-2026-gpuh5-9b21/"
         },
         {
@@ -2250,9 +2258,6 @@
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/lu-2026-io-analysis-b2c3/"
-        },
-        {
-          "@id": "https://grc.iit.edu/gnosis/publications/tallent-2026-dataflowdrs-5e21/"
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/tang-2025-s3-roofline-c7bd/"
@@ -3356,6 +3361,9 @@
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/hu-2026-improving-data-reuse-3e1f/"
+        },
+        {
+          "@id": "https://grc.iit.edu/gnosis/publications/wu-2026-hypim-pim-a7e3/"
         },
         {
           "@id": "https://grc.iit.edu/gnosis/publications/lu-2026-io-aware-ri45/"
@@ -4894,7 +4902,7 @@
       "@type": "ResearchProject",
       "@id": "https://grc.iit.edu/research/projects/portus/",
       "url": "https://grc.iit.edu/research/projects/portus/",
-      "name": "Portus",
+      "name": "PORTUS",
       "description": "Workflow porting and performance tuning with PNNL",
       "startDate": "2026-08-01",
       "keywords": [
@@ -4911,10 +4919,10 @@
           "@id": "https://grc.iit.edu/center/team/nathan-tallent/"
         },
         {
-          "@id": "https://grc.iit.edu/center/team/anthony-kougkas/"
+          "@id": "https://grc.iit.edu/center/team/xian-he-sun/"
         },
         {
-          "@id": "https://grc.iit.edu/center/team/xian-he-sun/"
+          "@id": "https://grc.iit.edu/center/team/anthony-kougkas/"
         },
         {
           "@id": "https://grc.iit.edu/center/team/xiaoyang-lu/"

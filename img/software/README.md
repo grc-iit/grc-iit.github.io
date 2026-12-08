@@ -1,12 +1,11 @@
 # Product artwork
 
-CLIO product marks are separate brands. Do not use the Agent owl for Core,
-Kit, or Coder. Canonical paths are declared in data/resources/software.yaml.
+CLIO product marks are separate brands. Do not use the Agent owl for Core
+or Kit. Canonical paths are declared in data/resources/software.yaml.
 
 Verified against the product sites on 2026-11-14:
 
 - clio-agent/mark.svg: https://clio.iowarp.ai/clio-mark-small.svg, copied unchanged.
-- clio-coder/mark.webp: https://coder.iowarp.ai/assets/brand/clio-mark.webp, copied unchanged.
 - clio-core/mark.svg: https://core.iowarp.ai/assets/brand/clio-core-mark-light.svg,
   the dark teal artwork for a light ground, copied unchanged.
 - clio-core/mark-dark.svg: https://core.iowarp.ai/assets/brand/clio-core-mark.svg,

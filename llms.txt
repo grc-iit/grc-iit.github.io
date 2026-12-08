@@ -1,8 +1,8 @@
 # Gnosis Research Center
 
-> Gnosis Research Center studies high-performance computing, memory systems, parallel I/O, and intelligent data management. The public record contains 369 publications, 31 projects (14 active), 47 member profiles (42 current), and 7 patents.
+> Gnosis Research Center studies high-performance computing, memory systems, parallel I/O, and intelligent data management. The public record contains 370 publications, 31 projects (14 active), 47 member profiles (42 current), and 7 patents.
 
-The publication record counts 341 publications from 1999 on; the 28 earlier records are kept in the Archive. Accepted and forthcoming publications may describe future events. Dates retain the precision recorded by their sources.
+The publication record counts 342 publications from 1999 on; the 28 earlier records are kept in the Archive. Accepted and forthcoming publications may describe future events. Dates retain the precision recorded by their sources.
 
 ## Public Collections
 
@@ -32,7 +32,7 @@ The publication record counts 341 publications from 1999 on; the 28 earlier reco
 - [LABIOS](https://grc.iit.edu/research/projects/labios/): A patented label-based I/O paradigm, rebuilt as an agent I/O runtime for HPC applications and AI agents. Lifecycle: active.
 - [DTIO](https://grc.iit.edu/research/projects/dtio/): A task-based I/O runtime unifying HPC, Big Data, and ML data stacks through the DataTask abstraction. Lifecycle: active.
 - DOE Genesis Mission: The featured program comprises the following recorded collaborations.
-  - [Portus](https://grc.iit.edu/research/projects/portus/): Workflow porting and performance tuning with PNNL. Lifecycle: active.
+  - [PORTUS](https://grc.iit.edu/research/projects/portus/): Workflow porting and performance tuning with PNNL. Lifecycle: active.
   - [SPOTTER-AI](https://grc.iit.edu/research/projects/spotter-ai/): Provenance and threat attribution for Genesis workflows with Argonne. Lifecycle: active.
 
 ## Active Projects
