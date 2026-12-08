@@ -7,7 +7,21 @@
     <language>en-us</language>
     <atom:link href="https://grc.iit.edu/research/news/rss.xml" rel="self" type="application/rss+xml"/>
     <ttl>60</ttl>
-    <lastBuildDate>Fri, 13 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 15 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>CLIO, a framework for building AI agents for science, is formally launched at SC26</title>
+      <link>https://grc.iit.edu/gnosis/articles/2026/12/07/clio-launch-at-sc26/</link>
+      <guid isPermaLink="true">https://grc.iit.edu/research/news/#2026-12-07-clio-launch-at-sc26</guid>
+      <description>CLIO consists of GRC&apos;s open-source stack of CLIO Agent, CLIO Core, CLIO Kit and clio-relay, mainly funded by the NSF IOWarp project. At SC26, CLIO was presented through a technical paper, a round-table panel, an invited talk and papers at the PDSW workshop, posters, and live demonstrations at the DOE booth and the HDF5 birds-of-a-feather session.</description>
+      <content:encoded>&lt;p&gt;CLIO consists of GRC&amp;apos;s open-source stack of CLIO Agent, CLIO Core, CLIO Kit and clio-relay, mainly funded by the NSF IOWarp project. At SC26, CLIO was presented through a technical paper, a round-table panel, an invited talk and papers at the PDSW workshop, posters, and live demonstrations at the DOE booth and the HDF5 birds-of-a-feather session.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://grc.iit.edu/research/news/#2026-12-07-clio-launch-at-sc26&quot;&gt;Read this update at GRC&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <dc:creator>Gnosis Research Center</dc:creator>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 GMT</pubDate>
+      <category>knowledge-sharing</category>
+      <category>Roundup</category>
+      <category>SC</category>
+      <category>AI agents</category>
+      <category>HDF5</category>
+    </item>
     <item>
       <title>CLIO autumn releases add Intel GPU support and a data agent</title>
       <link>https://grc.iit.edu/gnosis/articles/2026/11/13/clio-in-2026-agent-to-marketplace/</link>
